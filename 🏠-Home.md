@@ -7,7 +7,7 @@
 ***항상 회화 순간을 녹음해두었다가  
 모르는 단어와 만들지 못한 문장을 학습하세요!***
 
-## [프로젝트 정보 ↗️](https://github.com/PSE-Applications/CasualConversation_iOS/wiki/프로젝트-정보)
-## [앱 정보 ↗️](https://github.com/PSE-Applications/CasualConversation_iOS/wiki/앱-정보)
+## [프로젝트 정보 ↗️](https://github.com/PSE-Applications/CasualConversation_iOS/wiki/🗂-프로젝트-정보)
+## [앱 정보 ↗️](https://github.com/PSE-Applications/CasualConversation_iOS/wiki/📱-앱-정보)
 ## [기술 정보 ↗️](https://github.com/PSE-Applications/CasualConversation_iOS/wiki/🛠-기술-정보)
 ## [이슈 및 트러블슈팅 ↗️](https://github.com/PSE-Applications/CasualConversation_iOS/wiki/📌-이슈-및-트러블슈팅)
